@@ -1,0 +1,3 @@
+interface:
+  display_name: "ClipRelay Video API"
+  short_description: "Build resumable ClipRelay video generation"

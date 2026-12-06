@@ -1,0 +1,3 @@
+interface:
+  display_name: "ClipRelay Image API"
+  short_description: "Build ClipRelay image generation and editing"

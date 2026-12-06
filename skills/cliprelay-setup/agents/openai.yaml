@@ -1,0 +1,3 @@
+interface:
+  display_name: "ClipRelay Setup"
+  short_description: "Configure ClipRelay clients or remote MCP"
